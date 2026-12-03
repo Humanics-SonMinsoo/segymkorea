@@ -1,7 +1,7 @@
 import { promises as fs } from 'fs'
 import path from 'path'
 import { randomUUID } from 'crypto'
-import type { DemoScheduleEntry, Lead, LeadAssignee, LeadInquiryType, LeadQuality } from '@/types/lead'
+import { LEAD_QUALITIES, type DemoScheduleEntry, type Lead, type LeadAssignee, type LeadInquiryType, type LeadQuality } from '@/types/lead'
 import { getUpstashRedis, redisGetJson, redisSetJson } from '@/lib/upstash-json'
 
 const DATA_PATH = path.join(process.cwd(), 'data', 'leads.json')
@@ -39,7 +39,9 @@ function normalizeLead(row: Partial<Lead>): Lead {
     demoTimeSlot: demoSchedules?.[0]?.timeSlot ?? (typeof row.demoTimeSlot === 'string' ? row.demoTimeSlot : undefined),
     demoSchedules,
     assignee: row.assignee === '홍창용' || row.assignee === '윤경준' ? row.assignee : '',
-    quality: row.quality === '유효리드' || row.quality === '무효리드' ? row.quality : '',
+    quality: (LEAD_QUALITIES.includes(row.quality as (typeof LEAD_QUALITIES)[number])
+      ? row.quality
+      : '') as LeadQuality,
   }
 }
 

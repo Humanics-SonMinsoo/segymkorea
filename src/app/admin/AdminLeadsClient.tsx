@@ -314,9 +314,9 @@ export default function AdminLeadsClient() {
               </div>
               <p className="text-xs text-white/70 mt-2 max-w-xl">
                 {tab === 'leads'
-                  ? `도입 문의·${DEMO_EXPERIENCE_COPY.adminLabel} 리드입니다. 담당자와 유효/무효를 기록할 수 있습니다.`
+                  ? `도입 문의·${DEMO_EXPERIENCE_COPY.adminLabel} 리드입니다. 담당자와 유효, 무효, 중복을 기록할 수 있습니다.`
                   : tab === 'brochure'
-                    ? '이메일로 소개서(PDF) 발송 전에 아래 목록을 확인하세요. 유효/무효 리드를 기록할 수 있습니다.'
+                    ? '이메일로 소개서(PDF) 발송 전에 아래 목록을 확인하세요. 유효, 무효, 중복 리드를 기록할 수 있습니다.'
                     : 'SEGYM DAY 이벤트 참여 신청 목록입니다.'}
               </p>
             </div>

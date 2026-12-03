@@ -1,6 +1,6 @@
 export type LeadAssignee = '홍창용' | '윤경준' | ''
 
-export type LeadQuality = '유효리드' | '무효리드' | ''
+export type LeadQuality = '유효리드' | '무효리드' | '중복리드' | ''
 
 export type LeadInquiryType = 'general' | 'demo'
 
@@ -37,4 +37,4 @@ export type Lead = {
 
 export const LEAD_ASSIGNEES: Exclude<LeadAssignee, ''>[] = ['홍창용', '윤경준']
 
-export const LEAD_QUALITIES: Exclude<LeadQuality, ''>[] = ['유효리드', '무효리드']
+export const LEAD_QUALITIES: Exclude<LeadQuality, ''>[] = ['유효리드', '무효리드', '중복리드']

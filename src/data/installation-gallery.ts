@@ -6,7 +6,7 @@
  */
 
 /** 최신 도입 센터 — 갤러리 최상단 `NEW 센터` (전체·해당 카테고리 탭) */
-export const INSTALLATION_NEW_IDS = ['40', '41', '42', '43', '37', '38', '39', '34', '35', '36'] as const
+export const INSTALLATION_NEW_IDS = ['51', '50', '49', '47', '46', '45', '44', '48', '52'] as const
 
 /** 최근 행사·전시 — 갤러리 상단 `최근 행사` (전체·행사·전시 탭) */
 export const INSTALLATION_NEW_EVENT_IDS = ['25', '26'] as const
@@ -89,6 +89,149 @@ function eventImagePath(event: 'spoex' | 'myprotein', num: number): string {
 }
 
 export const INSTALLATION_GALLERY: InstallationPhoto[] = [
+  {
+    id: '51',
+    src: '/images/installations/install-113.jpg',
+    title: '성남 분당구 익스홀릭 가넷 수내점',
+    alt: '세짐 설치 사례 — 성남 분당구 익스홀릭 가넷 수내점',
+    categoryId: 'health',
+    regionKey: '경기',
+    gallery: [
+      '/images/installations/install-113.jpg',
+      '/images/installations/install-114.jpg',
+      '/images/installations/install-115.jpg',
+      '/images/installations/install-116.jpg',
+    ],
+  },
+  {
+    id: '50',
+    src: '/images/installations/install-108.jpg',
+    title: '서울 강서구 JD테니스',
+    alt: '세짐 설치 사례 — 서울 강서구 JD테니스',
+    categoryId: 'health',
+    regionKey: '서울',
+    gallery: [
+      '/images/installations/install-108.jpg',
+      '/images/installations/install-109.jpg',
+      '/images/installations/install-110.jpg',
+      '/images/installations/install-111.jpg',
+      '/images/installations/install-112.jpg',
+    ],
+    thumbnailObjectPosition: '50% 40%',
+  },
+  {
+    id: '49',
+    src: '/images/installations/install-102.jpg',
+    title: '경기 과천시 메이크핏',
+    alt: '세짐 설치 사례 — 경기 과천시 메이크핏',
+    categoryId: 'pt',
+    regionKey: '경기',
+    gallery: [
+      '/images/installations/install-102.jpg',
+      '/images/installations/install-103.jpg',
+      '/images/installations/install-104.jpg',
+      '/images/installations/install-105.jpg',
+      '/images/installations/install-106.jpg',
+      '/images/installations/install-107.jpg',
+    ],
+    thumbnailObjectPosition: '50% 40%',
+  },
+  {
+    id: '47',
+    src: '/images/installations/install-93.jpg',
+    title: '광주 동구 피트니스N 조선대 2호점',
+    alt: '세짐 설치 사례 — 광주 동구 피트니스N 조선대 2호점',
+    categoryId: 'health',
+    regionKey: '광주',
+    gallery: [
+      '/images/installations/install-93.jpg',
+      '/images/installations/install-94.jpg',
+      '/images/installations/install-95.jpg',
+      '/images/installations/install-96.jpg',
+      '/images/installations/install-97.jpg',
+    ],
+    thumbnailObjectPosition: '50% 40%',
+  },
+  {
+    id: '46',
+    src: '/images/installations/install-88.jpg',
+    title: '인천 부평구 짐슈타인',
+    alt: '세짐 설치 사례 — 인천 부평구 짐슈타인',
+    categoryId: 'health',
+    regionKey: '인천',
+    gallery: [
+      '/images/installations/install-88.jpg',
+      '/images/installations/install-89.jpg',
+      '/images/installations/install-90.jpg',
+      '/images/installations/install-91.jpg',
+      '/images/installations/install-92.jpg',
+    ],
+    thumbnailObjectPosition: '50% 40%',
+  },
+  {
+    id: '45',
+    src: '/images/installations/install-83.jpg',
+    title: '경북 안동 AA GYM',
+    alt: '세짐 설치 사례 — 경북 안동 AA GYM',
+    categoryId: 'health',
+    regionKey: '경북',
+    gallery: [
+      '/images/installations/install-83.jpg',
+      '/images/installations/install-84.jpg',
+      '/images/installations/install-85.jpg',
+      '/images/installations/install-86.jpg',
+      '/images/installations/install-87.jpg',
+    ],
+  },
+  {
+    id: '44',
+    src: '/images/installations/install-76.jpg',
+    title: '수원 영통구 이루어짐 운동과학센터',
+    alt: '세짐 설치 사례 — 수원 영통구 이루어짐 운동과학센터',
+    categoryId: 'pt',
+    regionKey: '경기',
+    gallery: [
+      '/images/installations/install-76.jpg',
+      '/images/installations/install-77.jpg',
+      '/images/installations/install-78.jpg',
+      '/images/installations/install-79.jpg',
+      '/images/installations/install-80.jpg',
+      '/images/installations/install-81.jpg',
+      '/images/installations/install-82.jpg',
+    ],
+    thumbnailObjectPosition: '50% 45%',
+  },
+  {
+    id: '48',
+    src: '/images/installations/install-98.jpg',
+    title: '서울 강북구 유포리아 PT&필라테스',
+    alt: '세짐 설치 사례 — 서울 강북구 유포리아 PT&필라테스',
+    categoryId: 'pt',
+    regionKey: '서울',
+    gallery: [
+      '/images/installations/install-98.jpg',
+      '/images/installations/install-99.jpg',
+      '/images/installations/install-100.jpg',
+      '/images/installations/install-101.jpg',
+    ],
+    thumbnailObjectPosition: '50% 45%',
+  },
+  {
+    id: '52',
+    src: '/images/installations/install-117.jpg',
+    title: '서울 영등포구 에어스포렉스',
+    alt: '세짐 설치 사례 — 서울 영등포구 에어스포렉스',
+    categoryId: 'public',
+    regionKey: '서울',
+    gallery: [
+      '/images/installations/install-117.jpg',
+      '/images/installations/install-118.jpg',
+      '/images/installations/install-119.jpg',
+      '/images/installations/install-120.jpg',
+      '/images/installations/install-121.jpg',
+      '/images/installations/install-122.jpg',
+    ],
+  },
   {
     id: '40',
     src: '/images/installations/install-70.png',
